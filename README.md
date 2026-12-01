@@ -87,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/gurushetty18/LeetCode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1903-largest-odd-number-in-string](https://github.com/gurushetty18/LeetCode/tree/master/1903-largest-odd-number-in-string) |
 | [2396-strictly-palindromic-number](https://github.com/gurushetty18/LeetCode/tree/master/2396-strictly-palindromic-number) |
+| [2413-smallest-even-multiple](https://github.com/gurushetty18/LeetCode/tree/master/2413-smallest-even-multiple) |
 | [3360-stone-removal-game](https://github.com/gurushetty18/LeetCode/tree/master/3360-stone-removal-game) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/gurushetty18/LeetCode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3870-count-commas-in-range](https://github.com/gurushetty18/LeetCode/tree/master/3870-count-commas-in-range) |
@@ -459,6 +460,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/gurushetty18/LeetCode/tree/master/0204-count-primes) |
+| [2413-smallest-even-multiple](https://github.com/gurushetty18/LeetCode/tree/master/2413-smallest-even-multiple) |
 ## Primality Test
 |  |
 | ------- |
