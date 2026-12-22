@@ -83,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0263-ugly-number](https://github.com/gurushetty18/LeetCode/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/gurushetty18/LeetCode/tree/master/0268-missing-number) |
 | [0326-power-of-three](https://github.com/gurushetty18/LeetCode/tree/master/0326-power-of-three) |
+| [0365-water-and-jug-problem](https://github.com/gurushetty18/LeetCode/tree/master/0365-water-and-jug-problem) |
 | [0415-add-strings](https://github.com/gurushetty18/LeetCode/tree/master/0415-add-strings) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/gurushetty18/LeetCode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/gurushetty18/LeetCode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -364,6 +365,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0100-same-tree](https://github.com/gurushetty18/LeetCode/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/gurushetty18/LeetCode/tree/master/0101-symmetric-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/gurushetty18/LeetCode/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0365-water-and-jug-problem](https://github.com/gurushetty18/LeetCode/tree/master/0365-water-and-jug-problem) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/gurushetty18/LeetCode/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Binary Tree
 |  |
@@ -426,6 +428,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0101-symmetric-tree](https://github.com/gurushetty18/LeetCode/tree/master/0101-symmetric-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/gurushetty18/LeetCode/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0301-remove-invalid-parentheses](https://github.com/gurushetty18/LeetCode/tree/master/0301-remove-invalid-parentheses) |
+| [0365-water-and-jug-problem](https://github.com/gurushetty18/LeetCode/tree/master/0365-water-and-jug-problem) |
 ## Database
 |  |
 | ------- |
@@ -520,4 +523,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/gurushetty18/LeetCode/tree/master/0287-find-the-duplicate-number) |
+## Bézout's Lemma
+|  |
+| ------- |
+| [0365-water-and-jug-problem](https://github.com/gurushetty18/LeetCode/tree/master/0365-water-and-jug-problem) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [0365-water-and-jug-problem](https://github.com/gurushetty18/LeetCode/tree/master/0365-water-and-jug-problem) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [0365-water-and-jug-problem](https://github.com/gurushetty18/LeetCode/tree/master/0365-water-and-jug-problem) |
+## Extended Euclidean Algorithm
+|  |
+| ------- |
+| [0365-water-and-jug-problem](https://github.com/gurushetty18/LeetCode/tree/master/0365-water-and-jug-problem) |
 <!---LeetCode Topics End-->
